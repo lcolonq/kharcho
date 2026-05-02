@@ -1,0 +1,7 @@
+* The Soup Situation
+- we can show the rooms and play the sounds
+- we gotta parse the ini files and handle stuff thereby (multi-frame guys, fov, etc.)
+- Our Big Goal
+  + support all of the built-in bapalon guys
+  + make it run in the browser
+    - we need an idea for how to load these in the browser
