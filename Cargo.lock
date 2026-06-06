@@ -2576,6 +2576,7 @@ dependencies = [
 [[package]]
 name = "teleia"
 version = "0.1.0"
+source = "git+https://github.com/lcolonq/teleia#cfc7accbb1b4cddaa3ab53558d5067218afcdd0e"
 dependencies = [
  "ahash",
  "base64 0.22.1",

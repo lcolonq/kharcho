@@ -5,7 +5,7 @@ mod room;
 pub fn main() -> teleia::Erm<()> {
     let room_path = std::env::args().nth(1).unwrap();
     teleia::run("game", 640, 480, teleia::Options::FULLSCREEN_MOUSE,
-        |ctx| game::Game::new(ctx, &room_path)
+        |ctx, _st| game::Game::new(ctx, &room_path)
     )
 }
 

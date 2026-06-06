@@ -76,11 +76,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1777329908,
-        "narHash": "sha256-UhRpKmDNj7chpHjaO+EpGBTyBnCpgntYp1fMyikbVyU=",
+        "lastModified": 1778890311,
+        "narHash": "sha256-JZx/jh/E16SlAATrzQvB7kZcbBBfXX0zCqpwgw+Qlfc=",
         "owner": "lcolonq",
         "repo": "pit",
-        "rev": "7748d30575151af59844f43a0e9149b18c40f2f1",
+        "rev": "48ab2cb8e3de88dbd0722337bd4617ad22de1a12",
         "type": "github"
       },
       "original": {
@@ -158,11 +158,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1777601333,
-        "narHash": "sha256-pOr1roqZnzGw6qoFwLEb4QSGQFsWL9v65LHbrWTUsYk=",
+        "lastModified": 1780690850,
+        "narHash": "sha256-TxMDw8ksi8OTqPGXu3+uCLGlpGUaNem4YZSxwnlvJDs=",
         "owner": "lcolonq",
         "repo": "teleia",
-        "rev": "4c9541f35913bb8e68a07ad6ab4628d241099482",
+        "rev": "cfc7accbb1b4cddaa3ab53558d5067218afcdd0e",
         "type": "github"
       },
       "original": {
